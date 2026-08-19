@@ -16,12 +16,11 @@ Security-cleaned code snapshot for a custom electronics retrofit on a 1990s Hond
 
 ## Printable hardware
 
-Eight project-specific STL exports are included: two handlebar-cover variants, a GPS antenna cover, display-glass protector, 5 V regulator cover, and three muffler pieces. Native/editable CAD, assemblies, STEP/Parasolid files, simulation projects, PCB component models, and 3MF project files remain private.
+Five project-specific STL exports are included: two handlebar-cover variants, a GPS antenna cover, display-glass protector, and 5 V regulator cover. Native/editable CAD, assemblies, STEP/Parasolid files, simulation projects, PCB component models, 3MF project files, and unrelated motorcycle systems remain outside this repository.
 
-| Handlebar and electronics | Exhaust |
+| Handlebar cover | GPS antenna cover |
 |---|---|
-| [![Screen cover preview](docs/images/hardware/handlebar-cover-screen-rev2.png)](hardware/stl/handlebar/handlebar-cover-screen-rev2.stl) | [![Muffler lower-section preview](docs/images/hardware/muffler-bottom.png)](hardware/stl/exhaust/muffler-bottom.stl) |
-| [![GPS antenna cover preview](docs/images/hardware/gps-antenna-cover.png)](hardware/stl/handlebar/gps-antenna-cover.stl) | [![Muffler upper-section preview](docs/images/hardware/muffler-top.png)](hardware/stl/exhaust/muffler-top.stl) |
+| [![Screen cover preview](docs/images/hardware/handlebar-cover-screen-rev2.png)](hardware/stl/handlebar/handlebar-cover-screen-rev2.stl) | [![GPS antenna cover preview](docs/images/hardware/gps-antenna-cover.png)](hardware/stl/handlebar/gps-antenna-cover.stl) |
 
 See [the STL manifest](hardware/stl/README.md) for exact dimensions, triangle counts, hashes, source mapping, and safety notes.
 
@@ -82,6 +81,6 @@ python tools/generate_tiles.py waypoints.csv output_tiles
 
 ## Safety and licensing
 
-This code and the published meshes are experimental and not safety-rated. Do not use the display while riding, connect electronics to motorcycle circuits without proper automotive protection, or install printed exhaust parts without independent material, temperature, vibration, fit, and structural validation.
+This code and the published meshes are experimental and not safety-rated. Do not use the display while riding or connect electronics to motorcycle circuits without proper automotive protection and independent electrical, vibration, fit, and structural validation.
 
 See [NOTICE.md](NOTICE.md). The original files had no license, so this publication does not add one.

@@ -15,4 +15,4 @@ The following private or provenance-unclear material is intentionally omitted:
 
 Honda, NSR, and related marks belong to their respective owners. This is an independent enthusiast project and is not endorsed by Honda.
 
-Eight project-specific STL mesh exports are intentionally included with rendered previews. Their inclusion does not grant an open-source hardware license, certify fit or printability, or make them suitable for road or exhaust service.
+Five project-specific handlebar/electronics STL mesh exports are intentionally included with rendered previews. Their inclusion does not grant an open-source hardware license, certify fit or printability, or make them suitable for road service.
