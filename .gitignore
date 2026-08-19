@@ -1,0 +1,22 @@
+# Local route and map data
+*.gpx
+*.csv
+output_tiles/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Arduino build output and editor files
+build/
+.pio/
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Secrets
+.env
+.env.*
+!.env.example
