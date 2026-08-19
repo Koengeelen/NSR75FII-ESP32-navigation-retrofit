@@ -8,8 +8,11 @@ The following private or provenance-unclear material is intentionally omitted:
 
 - GPX and CSV route coordinates
 - API credentials and machine-specific absolute paths
-- CAD, STL, 3MF, and SolidWorks files
+- all native/editable CAD, STEP/Parasolid, assembly, simulation, PCB-production, and 3MF project files
+- supplier-derived PCB-component STL exports and other meshes with unclear third-party provenance
 - bitmap/logo assets whose origin was not documented
 - an older generic LCD demonstration sketch with unclear upstream provenance
 
 Honda, NSR, and related marks belong to their respective owners. This is an independent enthusiast project and is not endorsed by Honda.
+
+Eight project-specific STL mesh exports are intentionally included with rendered previews. Their inclusion does not grant an open-source hardware license, certify fit or printability, or make them suitable for road or exhaust service.
