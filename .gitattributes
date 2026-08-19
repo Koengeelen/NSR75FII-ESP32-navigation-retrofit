@@ -1,0 +1,17 @@
+*.stl binary
+*.png binary
+*.pdf binary
+*.zip binary
+*.GTL binary
+*.GBL binary
+*.GTO binary
+*.GBO binary
+*.GTS binary
+*.GBS binary
+*.GTP binary
+*.GBP binary
+*.GKO binary
+*.GDL binary
+*.GDD binary
+*.DRL binary
+hardware/pcb/assembly/*.csv text eol=lf

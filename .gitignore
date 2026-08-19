@@ -1,6 +1,8 @@
 # Local route and map data
 *.gpx
 *.csv
+!hardware/pcb/assembly/
+!hardware/pcb/assembly/*.csv
 output_tiles/
 
 # Python
